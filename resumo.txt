@@ -1,0 +1,1 @@
+Hoje na aula aprendemos sobre as branchs, como cria a branch, como ver as branchs, selecionar as branchs e excluir.
